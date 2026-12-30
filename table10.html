@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Kubernetes Cluster Telemetry</title>
+</head>
+<style>
+    table{
+        color:crimson;background-color:rgb(231, 212, 166);
+    }
+</style>
+<body>
+    <h1 style="color: indianred;">Global Kubernetes Cluster Telemetry</h1>
+    <table border="1"> 
+        <tr> 
+            <th>Cluster ID	</th>
+            <th>Region</th>
+            <th>Nodes</th>
+            <th>CPU %</th>
+            <th>RAM %</th>
+            <th>Ingress	</th>
+            <th>Egress</th>
+            <th>p99 (ms)</th>
+            <th>Uptime</th>
+            <th>Alerts</th>
+        </tr>
+        <tr> 
+            <td>k8s-ap-01</td>
+            <td>ap-south-1	</td>
+            <td>48</td>
+            <td>62%</td>
+            <td>71%</td>
+            <td>1.2 Gbps</td>
+            <td>2.4 Gbps</td>
+            <td>45</td>
+            <td>99.99%</td>
+            <td>0</td>
+        </tr>
+        <tr>
+            <td>k8s-ap-02	</td>
+            <td>ap-southeast-1</td>
+            <td>36</td>
+            <td>54%</td>
+            <td>64%</td>
+            <td>0.9 Gbps</td>
+            <td></td>
+            <td>52</td>
+            <td>99.99%</td>
+            <td>0</td>
+        </tr>
+        <tr>
+            <td> k8s-ap-03</td>
+            <td>ap-northeast-1	</td>
+            <td>64</td>
+            <td>78%</td>
+            <td>82%</td>
+            <td>2.1 Gbps</td>
+            <td>4.0 Gbps</td>
+            <td>39</td>
+            <td>99.98%</td>
+            <td>1</td>
+        </tr>
+        <tr> 
+            <td>k8s-me-01</td>
+            <td>me-central-1</td>
+            <td>24</td>
+            <td>45%</td>
+            <td>51%</td>
+            <td>0.6gbps</td>
+            <td>1.1 Gbps</td>
+            <td>48</td>
+            <td>100.0%</td>
+            <td>0</td>
+        </tr>
+        <tr>  
+            <td>k8s-eu-01</td>
+            <td>eu-west-1</td>
+            <td>72</td>
+            <td>69%</td>
+            <td>74%</td>
+            <td>2.5 Gbps</td>
+            <td>4.8 Gbps</td>
+            <td>44</td>
+            <td>99.99%</td>
+            <td>0</td>
+        </tr>
+        <tr> 
+            <td>k8s-eu-02</td>
+            <td>eu-central-1</td>
+            <td>56</td>
+            <td>61%</td>
+            <td>68%</td>
+            <td>1.8Gbps</td>
+            <td>3.2Gbps</td>
+            <td>36</td>
+            <td>99.99%</td>
+            <td>0</td>
+        </tr>
+        <tr> 
+            <td>k8s-us-01</td>
+            <td>us-east-1</td>
+            <td>128</td>
+            <td>84%</td>
+            <td>86%</td>
+            <td>4.5Gbps</td>
+            <td>8.9Gbps</td>
+            <td>34</td>
+            <td>99.97%</td>
+            <td>2</td>
+        </tr>
+        <tr>
+            <td> Fleet Totals / Avg</td>
+            <td></td>
+            <td>428	</td>
+            <td>64.7%</td>
+            <td>70.9%</td>
+            <td>13.6 Gbps</td>
+            <td>26.2 Gbps</td>
+            <td>42.6 ms</td>
+            <td>99.99%</td>
+            <td>3</td>
+        </tr>
+        <tr></tr>
+    </table>
+</body>
+</html>
